@@ -12,7 +12,7 @@ CK PropFirm has no standing discount code. Its offers are campaigns, each with i
 ## Latest CK PropFirm deal: Black Friday: 30% Off All Challenges
 
 - Published: 2026-11-25
-- Offer ends: 2026-11-29 23:59
+- Offer ends: 2026-11-29 23:59 (ended)
 - Offer: 30% off
 - Scope: All Challenges
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -26,7 +26,7 @@ CK PropFirm has no standing discount code. Its offers are campaigns, and each ca
 
 **How much is the current CK PropFirm deal?**
 
-**Black Friday: 30% Off All Challenges** — published 2026-11-25. Offer ends: 2026-11-29 23:59. The offer is 30% off.
+**Black Friday: 30% Off All Challenges** — published 2026-11-25. Offer ends: 2026-11-29 23:59 (ended). The offer is 30% off.
 
 ---
 
@@ -38,7 +38,7 @@ Total deals tracked: **55**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-25 | CK PropFirm: Black Friday: 30% Off All Challenges | 30% off | 2026-11-29 23:59 | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/) |
+| 2026-11-25 | CK PropFirm: Black Friday: 30% Off All Challenges | 30% off | 2026-11-29 23:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/) |
 | 2026-11-16 | CK PropFirm: 85% Off All Evaluation Challenges | 85% off | Limited time | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-flash-85-off-evaluations/) |
 | 2026-11-11 | CK PropFirm: Black Friday: 80% Off Challenges | 80% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-80-off-all-challenges/) |
 | 2026-11-06 | CK PropFirm: Diwali 80% Off All Challenges | 80% off | 2026-11-11 (ended) | Diwali | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-diwali-80-off-challenges/) |
