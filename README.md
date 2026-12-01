@@ -1,22 +1,23 @@
 # CK PropFirm Discount Code, Deals History & Dataset
 
-CK PropFirm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Black Friday: 30% Off All Challenges".
+CK PropFirm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Cyber Monday: 70% Off + Free Reset".
 
 - Code: none — CK PropFirm runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-11-25
+- Last deal published: 2026-11-30
 - GitHub repository: [CK PropFirm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/ckcapital-deals)
 - Firm page: [CK PropFirm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/ckcapital/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest CK PropFirm deal: Black Friday: 30% Off All Challenges
+## Latest CK PropFirm deal: Cyber Monday: 70% Off + Free Reset
 
-- Published: 2026-11-25
-- Offer ends: 2026-11-29 23:59 (ended)
-- Offer: 30% off
-- Scope: All Challenges
+- Published: 2026-11-30
+- Offer ends: 2026-12-02
+- Offer: 70% off
+- Event: Cyber Monday
+- Scope: Any Account Size And Challenge Type, Excluding Instant (Free Reset Included)
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [CK PropFirm Deal Page](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/)
+- Deal page: [CK PropFirm Deal Page](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/)
 
 ## CK PropFirm Discount Code & Deals History FAQ
 
@@ -26,18 +27,19 @@ CK PropFirm has no standing discount code. Its offers are campaigns, and each ca
 
 **How much is the current CK PropFirm deal?**
 
-**Black Friday: 30% Off All Challenges** — published 2026-11-25. Offer ends: 2026-11-29 23:59 (ended). The offer is 30% off.
+**Cyber Monday: 70% Off + Free Reset** — published 2026-11-30. Offer ends: 2026-12-02. The offer is 70% off.
 
 ---
 
 ## CK PropFirm Deals History
 
-Total deals tracked: **55**
+Total deals tracked: **56**
 
-### 2026 (39 deals)
+### 2026 (40 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-30 | CK PropFirm: Cyber Monday: 70% Off + Free Reset | 70% off | 2026-12-02 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/) |
 | 2026-11-25 | CK PropFirm: Black Friday: 30% Off All Challenges | 30% off | 2026-11-29 23:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/) |
 | 2026-11-16 | CK PropFirm: 85% Off All Evaluation Challenges | 85% off | Limited time | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-flash-85-off-evaluations/) |
 | 2026-11-11 | CK PropFirm: Black Friday: 80% Off Challenges | 80% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-80-off-all-challenges/) |
