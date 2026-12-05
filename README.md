@@ -41,8 +41,8 @@ Total deals tracked: **56**
 |---|---|---|---|---|---|
 | 2026-11-30 | CK PropFirm: Cyber Monday: 70% Off + Free Reset | 70% off | 2026-12-02 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/) |
 | 2026-11-25 | CK PropFirm: Black Friday: 30% Off All Challenges | 30% off | 2026-11-29 23:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/) |
-| 2026-11-16 | CK PropFirm: 85% Off All Evaluation Challenges | 85% off | Limited time | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-flash-85-off-evaluations/) |
-| 2026-11-11 | CK PropFirm: Black Friday: 80% Off Challenges | 80% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-80-off-all-challenges/) |
+| 2026-11-16 | CK PropFirm: 85% Off All Evaluation Challenges | 85% off | Ended | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-flash-85-off-evaluations/) |
+| 2026-11-11 | CK PropFirm: Black Friday: 80% Off Challenges | 80% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-80-off-all-challenges/) |
 | 2026-11-06 | CK PropFirm: Diwali 80% Off All Challenges | 80% off | 2026-11-11 (ended) | Diwali | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-diwali-80-off-challenges/) |
 | 2026-11-02 | CK PropFirm: 75% off every challenge account | 75% off | 2026-11-30 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-75-percent-off-challenges-november/) |
 | 2026-10-23 | CK PropFirm: 80% Off Challenges in Final 24 Hours | 80% off | 2026-10-24 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ckpropfirm-80-off-challenges-final-24-hours/) |
