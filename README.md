@@ -1,22 +1,23 @@
 # CK PropFirm Discount Code, Deals History & Dataset
 
-CK PropFirm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "CK PropFirm 85% Off Challenges".
+CK PropFirm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Free Reset for 16 December Purchases".
 
 - Code: none — CK PropFirm runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-12-08
+- Last deal published: 2026-12-21
 - GitHub repository: [CK PropFirm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/ckcapital-deals)
 - Firm page: [CK PropFirm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/ckcapital/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest CK PropFirm deal: CK PropFirm 85% Off Challenges
+## Latest CK PropFirm deal: Free Reset for 16 December Purchases
 
-- Published: 2026-12-08
-- Offer ends: 2026-12-12 (ended)
-- Offer: 85% off
-- Scope: Challenges, Evaluations
+- Published: 2026-12-21
+- Offer ends: Limited time
+- Offer: Free Reset
+- Event: Christmas
+- Scope: 16 December Challenge Purchases For Reset, Any Challenge Size This Week For Giveaway Entry
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [CK PropFirm Deal Page](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/)
+- Deal page: [CK PropFirm Deal Page](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-christmas-free-reset-giveaway-entry/)
 
 ## CK PropFirm Discount Code & Deals History FAQ
 
@@ -26,18 +27,19 @@ CK PropFirm has no standing discount code. Its offers are campaigns, and each ca
 
 **How much is the current CK PropFirm deal?**
 
-**CK PropFirm 85% Off Challenges** — published 2026-12-08. Offer ends: 2026-12-12 (ended). The offer is 85% off.
+**Free Reset for 16 December Purchases** — published 2026-12-21. Offer ends: Limited time. The offer is Free Reset.
 
 ---
 
 ## CK PropFirm Deals History
 
-Total deals tracked: **57**
+Total deals tracked: **58**
 
-### 2026 (41 deals)
+### 2026 (42 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-21 | CK PropFirm: Free Reset for 16 December Purchases | Free Reset | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-christmas-free-reset-giveaway-entry/) |
 | 2026-12-08 | CK PropFirm: CK PropFirm 85% Off Challenges | 85% off | 2026-12-12 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-85-off-challenges-kept-live/) |
 | 2026-11-30 | CK PropFirm: Cyber Monday: 70% Off + Free Reset | 70% off | 2026-12-02 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-cyber-monday-70-off-free-reset/) |
 | 2026-11-25 | CK PropFirm: Black Friday: 30% Off All Challenges | 30% off | 2026-11-29 23:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/ckcapital/ck-propfirm-black-friday-30-off-all-challenges/) |
